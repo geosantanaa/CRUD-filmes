@@ -1,0 +1,13 @@
+[ {
+  "id" : 1,
+  "nome" : "aline",
+  "descricao" : "elsa",
+  "url" : "elsa",
+  "genero" : "ACAO"
+}, {
+  "id" : 2,
+  "nome" : "anana",
+  "descricao" : "anana",
+  "url" : "anana",
+  "genero" : "ROMANCE"
+} ]
